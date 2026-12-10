@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+/* Faqat yorug' rejimda ishlaydigan variant: light:hidden, light:block ... */
+@custom-variant light (&:where([data-theme="light"], [data-theme="light"] *));
+
+@theme {
+  --font-sans: var(--font-onest), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Fon qatlamlari */
+  --color-ink-950: #04060d;
+  --color-ink-900: #070b17;
+  --color-ink-850: #0a0f1e;
+  --color-ink-800: #0d1427;
+  --color-ink-700: #131c34;
+  --color-ink-600: #1c2745;
+
+  /* Semantik ranglar (rejimga qarab almashadi) */
+  --color-fg: #ffffff;
+  --color-fg-soft: #e2e8f0;
+  --color-body: #cbd5e1;
+  --color-mute: #8d98b3;
+  --color-subtle: #64748b;
+  --color-line: #ffffff;
+  --color-shade: rgb(0 0 0 / 0.65);
+
+  --color-brand-200: #c3d4ff;
+  --color-brand-300: #93b2ff;
+  --color-brand-400: #5f8dff;
+  --color-brand-500: #3a6dff;
+  --color-brand-600: #2453f0;
+  --color-brand-700: #1b40c4;
+
+  --color-gold-200: #ffe7a3;
+  --color-gold-300: #ffd666;
+  --color-gold-400: #ffc233;
+  --color-gold-500: #f5a70a;
+
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-float-slow: float 9s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+}
+
+/* Gradient va karta uchun qo'shimcha o'zgaruvchilar */
+:root {
+  --grad-a: #ffffff;
+  --grad-b: #b9c9ff;
+  --grad-brand: linear-gradient(100deg, #b4c8ff 0%, #6f98ff 45%, #3a6dff 100%);
+  --card-bg: linear-gradient(180deg, rgb(255 255 255 / 0.045), rgb(255 255 255 / 0.015));
+  --card-border: linear-gradient(180deg, rgb(255 255 255 / 0.14), rgb(255 255 255 / 0.03));
+  --card-shadow: none;
+}
+
+/* Yorug' rejim: toza oq emas, ko'zni charchatmaydigan sovuq kulrang-oq fon, chuqur navy matn */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --color-ink-950: #f3f5fa;
+  --color-ink-900: #ffffff;
+  --color-ink-850: #f8f9fd;
+  --color-ink-800: #ffffff;
+  --color-ink-700: #eef1f8;
+  --color-ink-600: #e2e7f2;
+
+  --color-fg: #0a1330;
+  --color-fg-soft: #1c2747;
+  --color-body: #364262;
+  --color-mute: #5a6584;
+  --color-subtle: #7c86a2;
+  --color-line: #142350;
+  --color-shade: rgb(20 35 80 / 0.16);
+
+  /* Och fonda o'qilishi uchun ochiq tuslar chuqurroq tuslarga almashtiriladi */
+  --color-brand-200: #1b40c4;
+  --color-brand-300: #2453f0;
+  --color-gold-200: #8a5a00;
+  --color-gold-300: #b47500;
+  --color-gold-400: #e09a00;
+  --color-rose-200: #be123c;
+  --color-rose-300: #e11d48;
+  --color-rose-400: #e11d48;
+  --color-emerald-300: #059669;
+  --color-emerald-400: #059669;
+  --color-amber-300: #d97706;
+  --color-amber-400: #d97706;
+  --color-yellow-200: #a16207;
+  --color-yellow-300: #ca8a04;
+  --color-sky-100: #075985;
+  --color-sky-300: #0369a1;
+  --color-pink-400: #db2777;
+
+  --grad-a: #0a1330;
+  --grad-b: #2b408f;
+  --grad-brand: linear-gradient(100deg, #5b86ff 0%, #2f5ff5 45%, #1b3aa8 100%);
+  --card-bg: linear-gradient(180deg, #ffffff, #fbfcff);
+  --card-border: linear-gradient(180deg, rgb(20 35 80 / 0.12), rgb(20 35 80 / 0.06));
+  --card-shadow: 0 1px 2px rgb(20 35 80 / 0.04), 0 14px 34px -18px rgb(20 35 80 / 0.18);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-ink-950 text-body antialiased;
+    overflow-x: clip;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: color-mix(in oklab, var(--color-brand-500) 45%, transparent);
+    color: white;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-brand-400);
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  [id] {
+    scroll-margin-top: 88px;
+  }
+}
+
+/* Rejim almashganda yumshoq o'tish (View Transitions API) */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation-duration: 0.35s;
+}
+
+/* Sarlavhadagi gradient matn */
+@utility text-gradient {
+  background: linear-gradient(180deg, var(--grad-a) 15%, var(--grad-b) 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+@utility text-gradient-brand {
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Gradient chegarali karta */
+@utility card {
+  position: relative;
+  border-radius: 1.25rem;
+  background: var(--card-bg) padding-box, var(--card-border) border-box;
+  border: 1px solid transparent;
+  box-shadow: var(--card-shadow);
+}
+
+/* Fondagi to'r */
+@utility bg-grid {
+  background-image:
+    linear-gradient(to right, color-mix(in srgb, var(--color-line) 4.5%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in srgb, var(--color-line) 4.5%, transparent) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 30%, transparent 75%);
+}
+
+@utility btn-primary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  color: white;
+  background: linear-gradient(180deg, var(--color-brand-400), var(--color-brand-600));
+  box-shadow:
+    inset 0 1px 0 rgb(255 255 255 / 0.25),
+    0 0 0 1px rgb(58 109 255 / 0.6),
+    0 10px 30px -8px rgb(58 109 255 / 0.65);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+  &:hover {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+    box-shadow:
+      inset 0 1px 0 rgb(255 255 255 / 0.3),
+      0 0 0 1px rgb(95 141 255 / 0.8),
+      0 16px 40px -8px rgb(58 109 255 / 0.8);
+  }
+  &:active { transform: translateY(0); }
+}
+
+@utility btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  font-weight: 600;
+  color: var(--color-fg-soft);
+  background: color-mix(in srgb, var(--color-line) 4%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-line) 12%, transparent);
+  transition: background 0.2s ease, box-shadow 0.2s ease;
+  &:hover {
+    background: color-mix(in srgb, var(--color-line) 8%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--color-line) 20%, transparent);
+  }
+}
+
+/* Sahifa yuklanganda yuqoriga suzib chiqish (LCP sarlavhaga qo'llanmaydi) */
+@utility fade-up {
+  animation: fade-up 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(18px); }
+  to { opacity: 1; transform: none; }
+}
+
+/* Scroll qilinganda paydo bo'lish — JavaScriptsiz (scroll-driven animations) */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal {
+      animation: reveal linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 38%;
+    }
+  }
+}
+
+@keyframes reveal {
+  from { opacity: 0; transform: translateY(32px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

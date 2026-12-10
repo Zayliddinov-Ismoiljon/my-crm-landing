@@ -1,0 +1,238 @@
+{
+  "meta": {
+    "title": "Markaz EDU CRM — oʻquv markaz uchun CRM tizimi",
+    "description": "Oʻquv markazni boshqarish dasturi: oʻquvchilar, guruhlar, toʻlovlar, davomat, lidlar va oʻqituvchilar oyligi bir joyda. Ketish xavfini aniqlash, guruhlar rentabelligi hisoboti va toʻliq Telegram bot integratsiyasi. Bepul demo.",
+    "keywords": [
+      "oʻquv markaz CRM",
+      "oʻquv markaz uchun CRM",
+      "oʻquv markazni boshqarish dasturi",
+      "oʻquv markaz dasturi",
+      "CRM tizimi Oʻzbekiston",
+      "oʻquvchilar hisobi dasturi",
+      "toʻlovlar va davomat nazorati",
+      "oʻquv markaz Telegram bot",
+      "guruhlar rentabelligi",
+      "Markaz EDU CRM"
+    ],
+    "ogAlt": "Markaz EDU CRM — oʻquv markazlar uchun aqlli CRM",
+    "ogTagline": "Oʻquv markazingizni raqamlar bilan boshqaring",
+    "ogPills": ["Ketish xavfi", "Aqlli hisobot", "Telegram bot"]
+  },
+  "nav": {
+    "advantages": "Afzalliklar",
+    "modules": "Imkoniyatlar",
+    "bot": "Telegram bot",
+    "process": "Qanday ishlaydi",
+    "faq": "Savollar",
+    "cta": "Demo olish",
+    "menu": "Menyuni ochish",
+    "close": "Menyuni yopish",
+    "language": "Til",
+    "theme": "Yorugʻ / qorongʻi rejim",
+    "home": "Bosh sahifa"
+  },
+  "hero": {
+    "badge": "Oʻquv markazlar uchun aqlli CRM",
+    "titleStart": "Oʻquv markazingizni",
+    "titleAccent": "raqamlar bilan",
+    "titleEnd": "boshqaring",
+    "subtitle": "Markaz EDU CRM ketish xavfi bor oʻquvchilarni oldindan koʻrsatadi, har bir guruhning foyda yoki zararini hisoblaydi va markazdagi har bir harakat haqida Telegramga xabar beradi.",
+    "ctaPrimary": "Bepul demo olish",
+    "ctaSecondary": "Telegramda yozish",
+    "points": ["Bepul demo", "Brauzer orqali — oʻrnatish shart emas", "Toʻliq Telegram integratsiya"]
+  },
+  "dashboard": {
+    "nav": ["Bosh sahifa", "Oʻquvchilar", "Guruhlar", "Toʻlovlar", "Davomat", "Hisobotlar"],
+    "title": "Bosh sahifa",
+    "period": "Noyabr, 2026",
+    "kpis": [
+      { "label": "Oylik tushum", "value": "84,6 mln", "delta": "+12%", "up": true },
+      { "label": "Faol oʻquvchilar", "value": "412", "delta": "+18", "up": true },
+      { "label": "Davomat", "value": "93%", "delta": "+2%", "up": true },
+      { "label": "Qarzdorlik", "value": "6,2 mln", "delta": "−8%", "up": false }
+    ],
+    "chartTitle": "Tushum dinamikasi",
+    "chartUnit": "mln soʻm",
+    "months": ["Iyn", "Iyl", "Avg", "Sen", "Okt", "Noy"],
+    "riskTitle": "Ketish xavfi",
+    "riskItems": [
+      { "name": "Jasur T.", "reason": "3 dars qoldirdi", "risk": 87 },
+      { "name": "Madina R.", "reason": "Davomat 58%", "risk": 64 },
+      { "name": "Sardor A.", "reason": "Toʻlov kechikdi", "risk": 41 }
+    ],
+    "toastApp": "Markaz EDU bot",
+    "toastTime": "hozir",
+    "toastTitle": "Toʻlov qabul qilindi",
+    "toastText": "Aziza K. · 450 000 soʻm",
+    "lossTitle": "Zararda ishlayotgan guruh",
+    "lossText": "Koreys tili · −1,2 mln"
+  },
+  "pains": {
+    "eyebrow": "Tanish holatmi?",
+    "title": "Daftar, Excel va cheksiz chatlar markazingizni sekinlashtiradi",
+    "items": [
+      { "title": "Oʻquvchi jimgina ketadi", "text": "Darsga kelmay qoʻyganini toʻlov vaqti kelgandagina bilasiz — bu payt allaqachon kech." },
+      { "title": "Qaysi guruh zarar koʻrayotgani nomaʼlum", "text": "Umumiy tushum bor, lekin har bir guruh oʻqituvchi oyligi va xarajatlarni qoplayaptimi — aniq javob yoʻq." },
+      { "title": "Qarzdorlik va toʻlovlar chalkash", "text": "Kim qancha qarz, kimning toʻlov kuni yaqinlashdi — har safar qoʻlda tekshirishga toʻgʻri keladi." },
+      { "title": "Kassa hisobotini kutasiz", "text": "Kun oxirida kassada qancha pul borligini bilish uchun administratorga qoʻngʻiroq qilasiz." }
+    ],
+    "solution": "Markaz EDU CRM bularning barchasini bitta tizimda hal qiladi"
+  },
+  "advantages": {
+    "eyebrow": "Asosiy afzalliklar",
+    "title": "Markazingizni bir qadam oldinga olib chiqadigan uchta imkoniyat",
+    "subtitle": "Oddiy hisob-kitobdan tashqari — Markaz EDU CRM sizga qaror qabul qilish uchun tayyor maʼlumot beradi."
+  },
+  "churn": {
+    "eyebrow": "Ketish xavfini aniqlash",
+    "title": "Ketmoqchi boʻlgan oʻquvchini u ketishidan oldin koʻring",
+    "text": "Tizim har bir oʻquvchining davomati va toʻlov intizomini kuzatib boradi va ketish ehtimoli yuqori boʻlganlarni avtomatik belgilaydi. Siz esa vaqtida bogʻlanib, oʻquvchini ham, daromadni ham saqlab qolasiz.",
+    "bullets": [
+      "Ketma-ket qoldirilgan darslar nazorati",
+      "Kechikayotgan toʻlovlar boʻyicha signal",
+      "Xavf darajasi boʻyicha saralangan roʻyxat"
+    ],
+    "mock": {
+      "title": "Ketish xavfi",
+      "subtitle": "Bu hafta eʼtibor talab qiladi",
+      "count": "7 ta oʻquvchi",
+      "riskLabel": "Xavf",
+      "action": "Bogʻlanish",
+      "rows": [
+        { "name": "Jasur Toʻxtayev", "group": "Ingliz tili B1", "signals": ["3 dars ketma-ket", "Toʻlov 12 kun kechikdi"], "risk": 87 },
+        { "name": "Madina Rahimova", "group": "Matematika (DTM)", "signals": ["Davomat 58%"], "risk": 64 },
+        { "name": "Sardor Aliyev", "group": "IT Frontend", "signals": ["Toʻlov 5 kun kechikdi"], "risk": 41 }
+      ]
+    }
+  },
+  "reports": {
+    "eyebrow": "Aqlli hisobot",
+    "title": "Har bir guruh qancha foyda keltirayotganini biling",
+    "text": "Guruh daromadidan oʻqituvchi oyligi va xarajatlar ayirib hisoblanadi. Eng foydali, eng kam daromadli va zararda ishlayotgan guruhlar bir qarashda koʻrinadi — qaysi yoʻnalishni kuchaytirish kerakligini aniq bilasiz.",
+    "bullets": [
+      "Guruhlar rentabelligi reytingi",
+      "Zararda ishlayotgan guruhlarni darhol koʻrish",
+      "Daromad, xarajat va sof foyda dinamikasi"
+    ],
+    "mock": {
+      "title": "Guruhlar rentabelligi",
+      "period": "Noyabr",
+      "unit": "mln",
+      "summary": [
+        { "label": "Daromad", "value": "96,4 mln" },
+        { "label": "Xarajat", "value": "58,1 mln" },
+        { "label": "Sof foyda", "value": "38,3 mln" }
+      ],
+      "groups": [
+        { "name": "Ingliz tili B2 · 18:00", "value": 7.4, "tag": "best" },
+        { "name": "IT Frontend", "value": 5.1, "tag": "" },
+        { "name": "Matematika (DTM)", "value": 2.3, "tag": "" },
+        { "name": "Rus tili A1", "value": 0.4, "tag": "low" },
+        { "name": "Koreys tili · kechki", "value": -1.2, "tag": "loss" }
+      ],
+      "tags": { "best": "Eng foydali", "low": "Eng kam daromad", "loss": "Zararda" }
+    }
+  },
+  "bot": {
+    "eyebrow": "Toʻliq Telegram integratsiya",
+    "title": "Markazdagi har bir harakat — Telegramingizda",
+    "text": "Toʻlovlar, xarajatlar, davomat va qarzdorlik haqidagi xabarlar avtomatik yuboriladi. Har kuni kassa hisoboti Telegramga keladi — markazda boʻlmasangiz ham hammasidan xabardorsiz.",
+    "listTitle": "Bot nimalar haqida xabar beradi",
+    "notifications": [
+      "Toʻlovlar",
+      "Xarajatlar",
+      "Davomat",
+      "Qarzdorlik",
+      "Toʻlov kuni",
+      "Bayram kunlari",
+      "Kunlik kassa hisoboti",
+      "Boshqa eslatmalar"
+    ],
+    "mock": {
+      "name": "Markaz EDU bot",
+      "status": "bot",
+      "messages": [
+        { "icon": "🎉", "title": "Bayram eslatmasi", "lines": ["Ertaga bayram — darslar boʻlmaydi. Bayramingiz muborak!"], "time": "08:00" },
+        { "icon": "⚠️", "title": "Qarzdorlik", "lines": ["5 ta oʻquvchining toʻlov muddati oʻtdi"], "time": "09:00" },
+        { "icon": "✅", "title": "Toʻlov qabul qilindi", "lines": ["Aziza Karimova · Ingliz tili B1", "450 000 soʻm · naqd"], "time": "14:32" },
+        { "icon": "📊", "title": "Kunlik kassa hisoboti", "lines": ["Kirim: 6 450 000 soʻm", "Chiqim: 1 200 000 soʻm", "Qoldiq: 5 250 000 soʻm"], "time": "20:00" }
+      ]
+    }
+  },
+  "modules": {
+    "eyebrow": "Imkoniyatlar",
+    "title": "Markazni boshqarish uchun kerak boʻlgan hamma narsa",
+    "subtitle": "Oʻquvchi qabul qilishdan tortib oylik hisobotgacha — barcha jarayonlar bitta tizimda.",
+    "items": [
+      { "id": "students", "title": "Oʻquvchilar", "text": "Har bir oʻquvchining maʼlumotlari, toʻlovlari va davomati bitta kartochkada." },
+      { "id": "groups", "title": "Guruhlar", "text": "Jadval, oʻqituvchi va guruh tarkibini qulay boshqarish." },
+      { "id": "payments", "title": "Toʻlovlar", "text": "Toʻlovlarni qabul qilish, qarzdorlik va toʻlov kunlari nazorati." },
+      { "id": "attendance", "title": "Davomat", "text": "Bir necha bosishda davomat va qoldirilgan darslar statistikasi." },
+      { "id": "leads", "title": "Lidlar", "text": "Potensial oʻquvchilarni yoʻqotmasdan, roʻyxatdan oʻtishgacha olib borish." },
+      { "id": "expenses", "title": "Xarajatlar va kassa", "text": "Har bir xarajat va kunlik kassa qoldigʻi aniq hisobda." },
+      { "id": "salary", "title": "Oʻqituvchilar oyligi", "text": "Oʻqituvchilar oyligini aniq va shaffof hisoblash." },
+      { "id": "reports", "title": "Aqlli hisobotlar", "text": "Guruhlar rentabelligi, daromad va xarajatlar tahlili." },
+      { "id": "churn", "title": "Ketish xavfi", "text": "Ketishi mumkin boʻlgan oʻquvchilar haqida oldindan ogohlantirish." },
+      { "id": "bot", "title": "Telegram bot", "text": "Har bir harakat va kunlik kassa hisoboti Telegramda." }
+    ]
+  },
+  "process": {
+    "eyebrow": "Qanday ishlaydi",
+    "title": "4 qadamda ishni boshlang",
+    "steps": [
+      { "title": "Soʻrov qoldiring", "text": "Ismingiz va telefon raqamingizni qoldiring — bir daqiqa ham ketmaydi." },
+      { "title": "Demo koʻrsatamiz", "text": "Mutaxassisimiz bogʻlanib, tizimni markazingiz misolida koʻrsatadi." },
+      { "title": "Sozlab beramiz", "text": "Guruhlar, toʻlovlar va Telegram botni markazingizga moslaymiz." },
+      { "title": "Natijani koʻring", "text": "Toʻlovlar, davomat va hisobotlar birinchi kundanoq nazoratda." }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Savollar",
+    "title": "Koʻp beriladigan savollar",
+    "items": [
+      { "q": "Markaz EDU CRM narxi qancha?", "a": "Narx markazingiz hajmi va kerakli imkoniyatlarga bogʻliq. Demo soʻrovini qoldiring — mutaxassisimiz bogʻlanib, sizga mos narxni aytadi." },
+      { "q": "Demo bepulmi?", "a": "Ha, demo mutlaqo bepul va hech qanday majburiyat yuklamaydi." },
+      { "q": "Ketish xavfi qanday aniqlanadi?", "a": "Tizim har bir oʻquvchining davomati va toʻlov intizomini tahlil qiladi. Darslarni ketma-ket qoldirish yoki toʻlovni kechiktirish kabi belgilar paydo boʻlsa, oʻquvchi xavf roʻyxatiga tushadi va siz buni darhol koʻrasiz." },
+      { "q": "Telegram bot qanday xabarlarni yuboradi?", "a": "Toʻlovlar, xarajatlar, davomat, qarzdorlik, toʻlov kuni, bayram kunlari va boshqa eslatmalar hamda har kuni kassa hisoboti Telegramga avtomatik yuboriladi." },
+      { "q": "Kichik oʻquv markaz uchun ham mos keladimi?", "a": "Ha. Tizim bir nechta guruhi bor kichik markazlar uchun ham, koʻp guruhli yirik markazlar uchun ham qulay." },
+      { "q": "Qaysi qurilmalarda ishlaydi?", "a": "Tizim brauzer orqali kompyuter, planshet va telefonda ishlaydi — hech narsa oʻrnatish shart emas. Bildirishnomalar esa Telegram orqali keladi." }
+    ]
+  },
+  "cta": {
+    "eyebrow": "Bepul demo",
+    "title": "Markazingizni bugundan raqamlar bilan boshqaring",
+    "subtitle": "Soʻrov qoldiring — mutaxassisimiz siz bilan bogʻlanib, tizimni koʻrsatadi va narxlar haqida maʼlumot beradi.",
+    "perks": ["Bepul va majburiyatsiz", "Narxlar haqida toʻliq maʼlumot", "Markazingizga mos yechim"],
+    "orContact": "Yoki toʻgʻridan-toʻgʻri bogʻlaning",
+    "form": {
+      "title": "Demo uchun soʻrov",
+      "name": "Ismingiz",
+      "namePlaceholder": "Masalan, Akmal",
+      "phone": "Telefon raqam",
+      "center": "Oʻquv markaz nomi",
+      "optional": "ixtiyoriy",
+      "centerPlaceholder": "Masalan, Smart Academy",
+      "submit": "Demo soʻrash",
+      "sending": "Yuborilmoqda…",
+      "nameError": "Ismingizni kiriting (kamida 3 ta harf)",
+      "phoneError": "Telefon raqamni toʻliq kiriting",
+      "error": "Xatolik yuz berdi. Qayta urinib koʻring yoki Telegram orqali yozing.",
+      "successTitle": "Soʻrovingiz qabul qilindi!",
+      "successText": "Tez orada mutaxassisimiz siz bilan bogʻlanadi.",
+      "again": "Yana soʻrov yuborish",
+      "rateLimited": "Juda koʻp soʻrov yuborildi. Bir necha daqiqadan soʻng qayta urinib koʻring.",
+      "privacy": "Maʼlumotlaringiz faqat siz bilan bogʻlanish uchun ishlatiladi."
+    }
+  },
+  "footer": {
+    "tagline": "Oʻquv markazlar uchun aqlli CRM tizimi: ketish xavfi, aqlli hisobotlar va toʻliq Telegram integratsiya.",
+    "navTitle": "Sahifa",
+    "contactTitle": "Aloqa",
+    "rights": "Barcha huquqlar himoyalangan."
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "text": "Siz qidirayotgan sahifa mavjud emas yoki koʻchirilgan.",
+    "back": "Bosh sahifaga qaytish"
+  }
+}
